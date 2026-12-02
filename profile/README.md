@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-**Samayna** builds software, websites and games.
+**Samayna** is a small studio building games, apps, and websites.
 
 ### Samayna Studios
 
